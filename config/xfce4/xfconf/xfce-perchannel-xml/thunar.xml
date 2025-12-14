@@ -1,0 +1,38 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="thunar" version="1.0">
+  <property name="last-location-bar" type="string" value="ThunarLocationButtons"/>
+  <property name="misc-change-window-icon" type="empty"/>
+  <property name="misc-full-path-in-title" type="empty"/>
+  <property name="misc-middle-click-in-tab" type="empty"/>
+  <property name="misc-volume-management" type="empty"/>
+  <property name="shortcuts-icon-size" type="string" value="THUNAR_ICON_SIZE_16"/>
+  <property name="last-view" type="string" value="ThunarIconView"/>
+  <property name="last-icon-view-zoom-level" type="string" value="THUNAR_ZOOM_LEVEL_150_PERCENT"/>
+  <property name="last-window-width" type="int" value="1920"/>
+  <property name="last-window-height" type="int" value="1006"/>
+  <property name="last-window-maximized" type="bool" value="true"/>
+  <property name="last-separator-position" type="int" value="210"/>
+  <property name="hidden-bookmarks" type="array">
+    <value type="string" value="recent:///"/>
+    <value type="string" value="trash:///"/>
+    <value type="string" value="computer:///"/>
+  </property>
+  <property name="last-image-preview-visible" type="bool" value="true"/>
+  <property name="last-side-pane" type="string" value="THUNAR_SIDEPANE_TYPE_SHORTCUTS"/>
+  <property name="last-toolbar-items" type="string" value="menu:0,back:1,forward:1,open-parent:1,open-home:1,new-tab:1,new-window:0,toggle-split-view:1,undo:0,redo:0,zoom-out:0,zoom-in:0,zoom-reset:0,view-as-icons:1,view-as-detailed-list:1,view-as-compact-list:0,view-switcher:0,location-bar:1,reload:1,search:1,uca-action-1749993414387333-1:1"/>
+  <property name="misc-single-click" type="bool" value="false"/>
+  <property name="misc-symbolic-icons-in-sidepane" type="bool" value="true"/>
+  <property name="hidden-devices" type="array">
+    <value type="string" value="76D843C6D84382FB"/>
+    <value type="string" value="31bc9ba2-05a7-458c-9b2a-adba57f3d02e"/>
+    <value type="string" value="786A5CA16A5C5DC6"/>
+    <value type="string" value="409c5ebf-c59c-452c-abdb-9a30eed2a1f0"/>
+    <value type="string" value="7651-622D"/>
+    <value type="string" value="7b667c06-3779-4417-a8ce-dd8c2879581f"/>
+  </property>
+  <property name="last-show-hidden" type="bool" value="true"/>
+  <property name="last-details-view-zoom-level" type="string" value="THUNAR_ZOOM_LEVEL_100_PERCENT"/>
+  <property name="last-details-view-column-widths" type="string" value="50,50,137,50,50,275,50,50,1342,50,50,77,50,153"/>
+  <property name="misc-confirm-close-multiple-tabs" type="bool" value="false"/>
+</channel>

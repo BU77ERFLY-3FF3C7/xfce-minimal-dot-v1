@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# Get the active window ID
+win_id=$(xprop -root _NET_ACTIVE_WINDOW | awk '{print $5}')
+
+# Get the window title
+title=$(xprop -id "$win_id" WM_NAME | cut -d '"' -f 2)
+
+# Output with Pango markup: bold + optional icon
+echo "<txt><span weight='bold' fgcolor='#CCCCCC'> $title</span></txt>"
+
